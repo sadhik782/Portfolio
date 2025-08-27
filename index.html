@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nitturu Sadhik - AI/ML Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>PORTFOLIO</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#interests" class="nav-link">Interests</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <i class="fas fa-moon" id="theme-icon"></i>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name">Nitturu Sadhik</span>
+                </h1>
+                <h2 class="hero-subtitle">AI/ML Engineer & Generative AI Enthusiast</h2>
+                <p class="hero-description">
+                    Aspiring AI/ML/DL Engineer and Generative AI enthusiast, currently pursuing B.Tech at Kalasalingam Academy of Research and Education. Passionate about applying advanced technologies in Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI to solve real-world problems.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn btn-secondary">View Projects</a>
+                </div>
+                <div class="social-links">
+                    <a href="#" onclick="openEmail('nitturusadhik9@gmail.com')" class="social-link">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/nitturu-sadhik-a9465a268/" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/sadhik782" class="social-link">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-card">
+                    <div class="profile-img">
+                        <img src="images/sadhik.jpg" alt="Nitturu Sadhik" />
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning (AIML) 
+                        with proficiency in Java, Python, and ML/Data technologies. I have hands-on experience in developing 
+                        NLP applications, machine learning models, and data analysis solutions using advanced technologies.
+                    </p>
+                    <p>
+                        I'm skilled in applying ML algorithms for real-world problems like query ambiguity detection and agricultural 
+                        demand forecasting. My passion lies in creating innovative AI solutions that solve practical challenges 
+                        and make impactful contributions to the tech industry.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <div class="about-card">
+                        <div class="card-header">
+                            <h3>Quick Facts</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="fact">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Tamil Nadu, India</span>
+                            </div>
+                            <div class="fact">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>B.Tech Computer Science & Engineering (AI & ML)</span>
+                            </div>
+                            <div class="fact">
+                                <i class="fas fa-trophy"></i>
+                                <span>Top 5% on CodeChef</span>
+                            </div>
+                            <div class="fact">
+                                <i class="fas fa-certificate"></i>
+                                <span>Java & DBMS Certifications</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-percentage="90%">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="85%">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Databases & Tools</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-percentage="80%">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="85%">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="90%">
+                            <i class="fas fa-code"></i>
+                            <span>VS Code</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>ML & Data Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-percentage="85%">
+                            <i class="fas fa-brain"></i>
+                            <span>NumPy</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="80%">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Pandas</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="70%">
+                            <i class="fas fa-language"></i>
+                            <span>NLTK</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-percentage="80%">
+                            <i class="fab fa-html5"></i>
+                            <span>HTML</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="80%">
+                            <i class="fab fa-css3-alt"></i>
+                            <span>CSS</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="65%">
+                            <i class="fas fa-file-word"></i>
+                            <span>LaTeX</span>
+                            <div class="skill-level">
+                                <div class="skill-bar" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-language"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sadhik782" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Detection and Correction of Ambiguities in User Queries Using NLP</h3>
+                    <p>
+                        Developed a web-based NLP application to detect contextual, lexical, syntactic, and semantic ambiguities in user queries. Used Python with NLTK, spaCy, and WordNet to analyze sentence structure, word senses, and context.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Flask</span>
+                        <span class="tech-tag">NLTK</span>
+                        <span class="tech-tag">spaCy</span>
+                        <span class="tech-tag">WordNet</span>
+                        <span class="tech-tag">HTML/CSS</span>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat">
+                            <span class="stat-value">2023</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">4+</span>
+                            <span class="stat-label">Ambiguity Types</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">Real-time</span>
+                            <span class="stat-label">Processing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-header">
+                        <div class="project-icon">
+                            <i class="fas fa-seedling"></i>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/sadhik782" class="project-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <h3>Demand Forecasting of Agricultural Products Using Machine Learning</h3>
+                    <p>
+                        Built a Random Forest-based ML model to forecast agricultural product demand using historical sales, weather, and inventory data. Developed a Streamlit web application for real-time demand visualization and forecasting.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Random Forest</span>
+                        <span class="tech-tag">Streamlit</span>
+                        <span class="tech-tag">NumPy</span>
+                        <span class="tech-tag">Pandas</span>
+                        <span class="tech-tag">Matplotlib</span>
+                        <span class="tech-tag">Heroku/AWS</span>
+                    </div>
+                    <div class="project-stats">
+                        <div class="stat">
+                            <span class="stat-value">2024</span>
+                            <span class="stat-label">Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">MAE: 533.9</span>
+                            <span class="stat-label">Model Accuracy</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-value">Real-time</span>
+                            <span class="stat-label">Forecasting</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>B.Tech in Computer Science and Engineering</h3>
+                            <span class="timeline-date">2022 - 2026</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h4>Kalasalingam Academy of Research and Education</h4>
+                            <p class="location">Tamil Nadu, India</p>
+                            <div class="grade">
+                                <span class="grade-label">CGPA:</span>
+                                <span class="grade-value">8.18 / 10</span>
+                            </div>
+                            <div class="specialization">
+                                <i class="fas fa-star"></i>
+                                <span>Specialization in Artificial Intelligence and Machine Learning</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Intermediate</h3>
+                            <span class="timeline-date">2020 - 2022</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h4>Sri Chaitanya Junior College</h4>
+                            <p class="location">Kurnool, India</p>
+                            <div class="grade">
+                                <span class="grade-label">XII:</span>
+                                <span class="grade-value">89.3%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>SSC</h3>
+                            <span class="timeline-date">2019 - 2020</span>
+                        </div>
+                        <div class="timeline-body">
+                            <h4>Sree Saraswathi High School</h4>
+                            <p class="location">Ananthapur, India</p>
+                            <div class="grade">
+                                <span class="grade-label">X:</span>
+                                <span class="grade-value">94%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interests Section -->
+    <section id="interests" class="interests">
+        <div class="container">
+            <h2 class="section-title">Areas of Interest</h2>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Artificial Intelligence & Machine Learning</h3>
+                    <p>Developing intelligent applications using Python, TensorFlow, and PyTorch.</p>
+                </div>
+                
+                <div class="interest-card">
+                    <div class="interest-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Full-Stack Development</h3>
+                    <p>Building responsive and scalable web applications using modern frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements & Certifications</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>CodeChef Programming Excellence</h3>
+                    <p>Ranked in the top 5% on CodeChef through consistent participation in competitive programming contests. Solved 1000+ coding problems on CodeChef (sadhik_2004).</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Java Certification - CodeChef</h3>
+                    <p>Completed 3 Java certification tracks on CodeChef (Learn, Practice, Problem Solving) demonstrating strong programming fundamentals and problem-solving skills.</p>
+                </div>
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">  
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h3>DBMS & Data Analysis - CodeChef</h3>
+                    <p>Successfully completed academic coursework in DBMS and DAA on CodeChef, gaining strong foundations in database design, SQL, algorithm design, and complexity analysis.</p>
+                </div>
+                
+                
+                <div class="achievement-card">
+                    <div class="achievement-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Professional Development Certifications</h3>
+                    <p>Completed TCS iON Career Edge - Young Professional and NPTEL Soft Skills & Soft Skills Development certifications, enhancing communication and professional abilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>
+                        I'm always interested in discussing new opportunities, innovative projects, 
+                        or just having a chat about technology and AI/ML.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="#" onclick="openEmail('nitturusadhik9@gmail.com')">nitturusadhik9@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+916305520508">+91-6305520508</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <span>Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" onclick="openEmail('nitturusadhik9@gmail.com')" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/nitturu-sadhik-a9465a268/" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/sadhik782" class="social-link">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="return false;">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="form-status" style="display: none; margin-top: 1rem; padding: 1rem; border-radius: 0.5rem;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-text">
+                    <p>&copy; 2024 Nitturu Sadhik. All rights reserved.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

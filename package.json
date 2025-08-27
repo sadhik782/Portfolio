@@ -1,0 +1,46 @@
+{
+  "name": "nitturu-sadhik-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Nitturu Sadhik - AI/ML Engineer & Generative AI Enthusiast",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "build": "echo 'Static site - no build process required'",
+    "deploy": "echo 'Ready for deployment to any static hosting service'"
+  },
+  "keywords": [
+    "portfolio",
+    "ai",
+    "machine-learning",
+    "generative-ai",
+    "deep-learning",
+    "nlp",
+    "web-development",
+    "python",
+    "java",
+    "javascript",
+    "css",
+    "html",
+    "responsive-design"
+  ],
+  "author": {
+    "name": "Nitturu Sadhik",
+    "email": "nitturusadhik9@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/nitturu-sadhik-a9465a268/",
+    "github": "https://github.com/sadhik782"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sadhik782/portfolio"
+  },
+  "homepage": "https://sadhik782.github.io/portfolio",
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
